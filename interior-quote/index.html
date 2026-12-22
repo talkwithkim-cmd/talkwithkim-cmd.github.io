@@ -1628,10 +1628,10 @@
     licenseWarnEl.classList.toggle('is-ok', licensed);
     let detail;
     if (licensed) {
-      detail = '현재 최종 합계 ' + won(c.total) + '원 · 건설업 등록 사업자로 표시됨' +
+      detail = '현재 최종 합계 ' + won(c.total) + ' · 건설업 등록 사업자로 표시됨' +
         ((state.licenseNo || '').trim() ? ' (등록번호 ' + (state.licenseNo || '').trim() + ')' : ' (등록번호 미입력)');
     } else {
-      detail = '현재 최종 합계 ' + won(c.total) + '원. 건설업 등록 사업자가 아니라면 이 금액 이상의 공사를 시공할 수 없습니다. [시공업체 프로필]의 건설업 등록 여부를 확인해 주세요.';
+      detail = '현재 최종 합계 ' + won(c.total) + '. 건설업 등록 사업자가 아니라면 이 금액 이상의 공사를 시공할 수 없습니다. [시공업체 프로필]의 건설업 등록 여부를 확인해 주세요.';
     }
     licenseWarnEl.innerHTML = '<svg class="glyph" aria-hidden="true"><use href="#glyph-info"></use></svg>' +
       '<div><b>1,500만 원 이상 공사 · ' + esc(LICENSE_PHRASE) + '</b><span>' + esc(detail) + '</span></div>';
